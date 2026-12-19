@@ -104,8 +104,8 @@ with multilingual descriptions added by `update_xml.py`. Change only the `Price`
 the `<Item tUID="...">` you need; the tUID matches the POS item id. Do not replace the whole
 file with a fresh POS export or the descriptions are lost.
 
-The printed menu scans are `img/menu/print/menu2026_1..4.jpg` (1280x1810, exported from the
-menu PSDs).
+The printed menu pages are `img/menu/print/menu2027_1..6.jpg` (1280x1656, Letter, exported from
+the 2027-01 print menu build in the newdoshrock repo, `docs/menu-2027/`).
 
 ### Adding Translations
 
