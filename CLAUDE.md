@@ -99,7 +99,7 @@ Key layouts in `_layouts/`:
 
 ### Changing Menu Prices
 
-Prices on `/full_menu*` come from `assets/data/menu.xml`, a copy of the ClusterPOS menu XML
+Prices on `/full-menu*` come from `assets/data/menu.xml`, a copy of the ClusterPOS menu XML
 with multilingual descriptions added by `update_xml.py`. Change only the `Price` attribute of
 the `<Item tUID="...">` you need; the tUID matches the POS item id. Do not replace the whole
 file with a fresh POS export or the descriptions are lost.

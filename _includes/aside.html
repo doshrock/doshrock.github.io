@@ -1,4 +1,5 @@
-<section class="no-padding" id="full_menu">
+<span id="full_menu" aria-hidden="true"></span>
+<section class="no-padding" id="full-menu">
   <aside class="bg-dark">
       <div class="container text-center">
           <div class="about">
@@ -38,13 +39,13 @@
 
               <!-- Buttons -->
 			  {% if page.lang == 'en' %}
-				  <a href="full_menu_en" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
+				  <a href="full-menu-en" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
 			  {% else if page.lang == 'fr' %}
-				  <a href="full_menu_fr" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
+				  <a href="full-menu-fr" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
 			  {% else if page.lang == 'kr' %}
-				  <a href="full_menu_kr" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
+				  <a href="full-menu-kr" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
 			  {% else %}
-				  <a href="full_menu" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
+				  <a href="full-menu" target="full_menu" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='key_menu_view' -%}</a>
 			  {% endif %}
 				  <a href="https://doshrock.clusterpos.com/#/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xl wow tada">{%- include i18n.html token='order_online' -%}&nbsp; <i class="fa fa-external-link"></i></a>
           </div>
