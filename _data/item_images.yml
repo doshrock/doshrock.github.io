@@ -1,0 +1,21 @@
+# Item photos served from img/menu/items/<tUID>.jpg instead of the POS MobileAppImageURL
+# (black background set, 2026-12). Key = POS item tUID.
+"23": /img/menu/items/23.jpg
+"28": /img/menu/items/28.jpg
+"29": /img/menu/items/29.jpg
+"30": /img/menu/items/30.jpg
+"48": /img/menu/items/48.jpg
+"49": /img/menu/items/49.jpg
+"72": /img/menu/items/72.jpg
+"73": /img/menu/items/73.jpg
+"89": /img/menu/items/89.jpg
+"124": /img/menu/items/124.jpg
+"133": /img/menu/items/133.jpg
+"136": /img/menu/items/136.jpg
+"137": /img/menu/items/137.jpg
+"138": /img/menu/items/138.jpg
+"147": /img/menu/items/147.jpg
+"159": /img/menu/items/159.jpg
+"160": /img/menu/items/160.jpg
+"185": /img/menu/items/185.jpg
+"190": /img/menu/items/190.jpg

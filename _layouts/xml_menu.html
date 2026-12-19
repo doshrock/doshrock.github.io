@@ -455,7 +455,7 @@
                     // Get images for category thumbnail (up to 4)
                     var collageImages = [];
                     for (var i = 0; i < activeItems.length; i++) {
-                        var img = activeItems[i].getAttribute('MobileAppImageURL');
+                        var img = itemImageURL(activeItems[i]);
                         if (img) {
                             collageImages.push(img);
                             if (collageImages.length >= 4) break;
@@ -506,7 +506,7 @@
                         // Display name based on language
                         var displayName = getItemName(item);
                         var displayDescription = getItemDescription(item);
-                        var imageURL = item.getAttribute('MobileAppImageURL') || '';
+                        var imageURL = itemImageURL(item);
                         var itemId = 'item-' + category.getAttribute('tUID') + '-' + index;
 
                         html += '<div class="col-lg-4 col-md-6 col-sm-12 menu-item mb-4">';
@@ -590,6 +590,13 @@
                     });
                 }
             };
+
+            // Local photos (black background set) override the POS image URL, keyed by item tUID
+            var localItemImages = {{ site.data.item_images | jsonify }};
+            function itemImageURL(item) {
+                var localImage = localItemImages[item.getAttribute('tUID')];
+                return localImage ? '{{ site.baseurl }}' + localImage : (item.getAttribute('MobileAppImageURL') || '');
+            }
 
             // Escape HTML to prevent XSS
             function escapeHtml(text) {
