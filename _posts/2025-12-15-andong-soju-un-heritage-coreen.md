@@ -41,7 +41,7 @@ Vous voulez découvrir le soju coréen premium? Vous pouvez trouver **Ilpoom Jin
 
 « Ilpoom » (일품) signifie « première classe » ou « premium », et ce soju est à la hauteur de son nom. À 25% d'alcool, il est plus doux et plus raffiné que le soju standard, ce qui le rend parfait pour accompagner les plats coréens. L'élégante bouteille givrée avec calligraphie traditionnelle reflète le soin apporté à cet alcool.
 
-Apportez une bouteille chez Doshrock (nous sommes BYOB!) et savourez-la à la coréenne - avec de la bonne nourriture et de la bonne compagnie.
+Savourez-la à la maison, à la coréenne - avec de la bonne nourriture et de la bonne compagnie.
 
 ## La philosophie de la cuisine coréenne
 

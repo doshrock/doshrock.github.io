@@ -35,7 +35,7 @@ The combination is genius: the rich, spicy pork contrasts beautifully with the m
 
 ## Bring Your Own Bottle!
 
-With our new BYOB permit, you can now bring your favorite wine, beer, or soju to enjoy with these delicious dishes. There's no corkage fee - just great food and great company.
+With our new BYOB permit, you can now bring your favorite wine or beer to enjoy with these delicious dishes. There's no corkage fee - just great food and great company.
 
 Come experience the authentic Korean drinking culture at Doshrock. Whether you're celebrating with friends or enjoying a quiet evening, our Anju menu is waiting for you!
 

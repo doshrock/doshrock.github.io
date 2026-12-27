@@ -41,7 +41,7 @@ Want to experience premium Korean soju yourself? You can find **Ilpoom Jinro** (
 
 "Ilpoom" (일품) means "first-class" or "premium," and this soju lives up to its name. At 25% alcohol content, it's smoother and more refined than standard soju, making it perfect for sipping alongside Korean dishes. The elegant frosted bottle with traditional calligraphy reflects the care put into this spirit.
 
-Bring a bottle to Doshrock (we're BYOB!) and enjoy it the Korean way - with good food and good company.
+Enjoy it at home the Korean way - with good food and good company.
 
 ## Korean Dining Philosophy
 

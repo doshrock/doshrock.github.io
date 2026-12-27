@@ -35,7 +35,7 @@ La combinaison est géniale : le porc riche et épicé contraste magnifiquement 
 
 ## Apportez votre bouteille!
 
-Avec notre nouveau permis BYOB, vous pouvez maintenant apporter votre vin, bière ou soju préféré pour accompagner ces délicieux plats. Il n'y a pas de frais de bouchon - juste de la bonne nourriture et de la bonne compagnie.
+Avec notre nouveau permis BYOB, vous pouvez maintenant apporter votre vin ou votre bière préférés pour accompagner ces délicieux plats. Il n'y a pas de frais de bouchon - juste de la bonne nourriture et de la bonne compagnie.
 
 Venez découvrir la culture authentique de consommation coréenne chez Doshrock. Que vous célébriez avec des amis ou que vous profitiez d'une soirée tranquille, notre menu Anju vous attend!
 
