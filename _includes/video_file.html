@@ -1,0 +1,4 @@
+{%- comment -%} Path of a film's file in the language of the page. usage: {% include video_file.html ref="story-kimchi" kind="mp4" %}; kind: mp4, webp, vtt {%- endcomment -%}
+{%- assign vf = site.data.videos[include.ref] -%}
+{%- case include.kind -%}{%- when 'mp4' -%}{%- assign own = vf.voices -%}{%- when 'webp' -%}{%- assign own = vf.covers -%}{%- else -%}{%- assign own = true -%}{%- endcase -%}
+/video/{{ include.ref }}{% if own %}.{{ page.lang | replace: 'kr', 'ko' }}{% endif %}.{{ include.kind }}

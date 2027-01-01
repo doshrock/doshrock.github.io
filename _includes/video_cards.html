@@ -4,10 +4,11 @@
 <ul class="video-grid">
   {%- for film in films limit: limit -%}
   {%- assign file = site.data.videos[film.ref] -%}
+  {%- capture cover %}{% include video_file.html ref=film.ref kind="webp" %}{% endcapture %}
   <li>
     <a class="video-card" href="{{ film.url }}">
       <span class="video-cover">
-        <img src="/video/{{ film.ref }}.webp" width="720" height="1280" alt="" loading="lazy">
+        <img src="{{ cover | strip }}" width="720" height="1280" alt="" loading="lazy">
         <i class="fa fa-play" aria-hidden="true"></i>
         <span class="video-length">0:{% if file.seconds < 10 %}0{% endif %}{{ file.seconds }}</span>
       </span>

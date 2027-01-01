@@ -1,18 +1,26 @@
-# One entry per film; the page texts are in _videos/<ref>.<lang>.md. Files: video/<ref>.mp4 (720x1280, about 4 MB) and video/<ref>.webp (cover).
-# file_en = another file for the English page. instagram / facebook = the public post, when there is one.
+# One entry per film; the page texts are in _videos/<ref>.<lang>.md.
+# Files in video/ (720x1280, about 4 MB): <ref>.mp4 and <ref>.webp (cover).
+# voices: true   = narrated in three languages: <ref>.fr.mp4, <ref>.en.mp4, <ref>.ko.mp4; every page plays its own language
+# covers: true   = one cover per language as well: <ref>.<lang>.webp
+# captions: true = <ref>.<lang>.vtt, offered in the player, off at first
+# instagram / facebook = the public post, when there is one
 story-kimchi:
   seconds: 29
-  subtitles: true
+  voices: true
+  covers: true
+  captions: true
 snow-onion:
   seconds: 23
   instagram: https://www.instagram.com/reel/DhYj-pdzpvi/
   facebook: https://www.facebook.com/reel/4701282050198341
 bulgogi-doshrock:
   seconds: 11
-  file_en: bulgogi-doshrock-en
+  voices: true
 jeyuk-tofu-kimchi:
   seconds: 13
+  voices: true
 box-choice:
   seconds: 11
+  voices: true
   instagram: https://www.instagram.com/reel/DhdTwmGxkNO/
   facebook: https://www.facebook.com/reel/1157263623532123

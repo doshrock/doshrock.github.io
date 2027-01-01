@@ -1,12 +1,10 @@
-{%- comment -%} One short film. usage: {% include video_player.html ref="story-kimchi" lazy=true %} {%- endcomment -%}
-{%- assign player_file = site.data.videos[include.ref] -%}
-{%- assign player_name = include.ref -%}
-{%- if page.lang == 'en' and player_file.file_en -%}{%- assign player_name = player_file.file_en -%}{%- endif -%}
-<video class="video-player" controls playsinline preload="none" width="720" height="1280" poster="/video/{{ include.ref }}.webp"{% if include.lazy %} loading="lazy"{% endif %}>
-  <source src="/video/{{ player_name }}.mp4" type="video/mp4">
-  {%- if player_file.subtitles %}
-  <track kind="captions" srclang="fr" label="Français" src="/video/{{ include.ref }}.fr.vtt">
-  <track kind="subtitles" srclang="en" label="English" src="/video/{{ include.ref }}.en.vtt"{% if page.lang == 'en' %} default{% endif %}>
-  <track kind="subtitles" srclang="ko" label="한국어" src="/video/{{ include.ref }}.ko.vtt"{% if page.lang == 'kr' %} default{% endif %}>
+{%- comment -%} One short film, narrated in the language of the page. usage: {% include video_player.html ref="story-kimchi" lazy=true %} {%- endcomment -%}
+{%- capture cover %}{% include video_file.html ref=include.ref kind="webp" %}{% endcapture -%}
+{%- capture film_mp4 %}{% include video_file.html ref=include.ref kind="mp4" %}{% endcapture -%}
+{%- capture captions %}{% include video_file.html ref=include.ref kind="vtt" %}{% endcapture -%}
+<video class="video-player" controls playsinline preload="none" width="720" height="1280" poster="{{ cover | strip }}"{% if include.lazy %} loading="lazy"{% endif %}>
+  <source src="{{ film_mp4 | strip }}" type="video/mp4">
+  {%- if site.data.videos[include.ref].captions %}
+  <track kind="captions" srclang="{{ page.lang | replace: 'kr', 'ko' }}" label="{% if page.lang == 'en' %}English{% elsif page.lang == 'kr' %}한국어{% else %}Français{% endif %}" src="{{ captions | strip }}">
   {%- endif %}
 </video>

@@ -1,6 +1,6 @@
 {%- assign film_file = site.data.videos[page.ref] -%}
-{%- assign file_name = page.ref -%}
-{%- if page.lang == 'en' and film_file.file_en -%}{%- assign file_name = film_file.file_en -%}{%- endif -%}
+{%- capture cover %}{% include video_file.html ref=page.ref kind="webp" %}{% endcapture -%}
+{%- capture film_mp4 %}{% include video_file.html ref=page.ref kind="mp4" %}{% endcapture -%}
 {%- if page.ref -%}{%- assign path = page.ref | append: '/' -%}{%- assign about = page.excerpt | strip_html | strip -%}{%- else -%}{%- assign path = '' -%}{%- assign about = site.data.i18n[page.lang].para_videos_intro -%}{%- endif %}
     <title>{{ page.title | escape }} | Doshrock</title>
     <meta name="description" content="{{ about | escape }}">
@@ -14,8 +14,8 @@
     <meta property="og:url" content="{{ site.url }}{{ page.url }}">
     {%- if page.ref %}
     <meta property="og:type" content="video.other">
-    <meta property="og:image" content="{{ site.url }}/video/{{ page.ref }}.webp">
-    <meta property="og:video" content="{{ site.url }}/video/{{ file_name }}.mp4">
+    <meta property="og:image" content="{{ site.url }}{{ cover | strip }}">
+    <meta property="og:video" content="{{ site.url }}{{ film_mp4 | strip }}">
     <meta property="og:video:type" content="video/mp4">
     <meta property="og:video:width" content="720">
     <meta property="og:video:height" content="1280">
@@ -25,8 +25,8 @@
       "@type": "VideoObject",
       "name": {{ page.title | jsonify }},
       "description": {{ about | jsonify }},
-      "thumbnailUrl": "{{ site.url }}/video/{{ page.ref }}.webp",
-      "contentUrl": "{{ site.url }}/video/{{ file_name }}.mp4",
+      "thumbnailUrl": "{{ site.url }}{{ cover | strip }}",
+      "contentUrl": "{{ site.url }}{{ film_mp4 | strip }}",
       "uploadDate": "{{ page.date | date: '%Y-%m-%d' }}T12:00:00-05:00",
       "duration": "PT{{ film_file.seconds }}S",
       "publisher": { "@type": "Restaurant", "name": "Doshrock", "url": "{{ site.url }}", "telephone": "+1-514-545-9115", "address": "15742 boul. de Pierrefonds, Pierrefonds, QC" }

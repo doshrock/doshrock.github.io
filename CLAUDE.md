@@ -111,8 +111,8 @@ the 2027-01 print menu build in the newdoshrock repo, `docs/menu-2027/`).
 
 Every film posted on Instagram or the Facebook Page also goes on `/videos/`, newest first; the home page shows the last four.
 
-1. `video/<ref>.mp4` (720x1280, H.264, crf 26, maxrate 1800k, faststart; about 4 MB) and `video/<ref>.webp` (720 px cover)
-2. An entry in `_data/videos.yml` (length, public post links; `subtitles: true` needs `video/<ref>.{fr,en,ko}.vtt`)
+1. A narrated film is made in three languages and every page plays its own: `video/<ref>.{fr,en,ko}.mp4` (720x1280, H.264, crf 26, maxrate 1800k, faststart; about 4 MB each). A film without a voice is one file, `video/<ref>.mp4`. Cover: `video/<ref>.webp`
+2. An entry in `_data/videos.yml` (length, `voices`, `covers`, `captions`, public post links; the flags are explained there)
 3. Three texts: `_videos/<ref>.fr.md`, `.en.md`, `.kr.md` (copy an existing one; `permalink` sets the language folder)
 4. A film that tells a story also gets a blog post in three languages with `{% include video_player.html ref="<ref>" lazy=true %}`
 
