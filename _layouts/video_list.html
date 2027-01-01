@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{% if page.lang == 'kr' %}ko{% else %}{{ page.lang }}{% endif %}">
+
+{% include head.html %}
+
+<body id="page-top">
+  {% include nav.html %}
+
+  <main class="video-page">
+    <div class="container">
+      <div class="text-center">
+        <h1>{{ page.title }}</h1>
+        <p class="text-muted">{%- include i18n.html token='para_videos_intro' -%}</p>
+      </div>
+      {% include video_cards.html %}
+    </div>
+  </main>
+
+  {% include bootstrap_js.html %}
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+# One entry per film; the page texts are in _videos/<ref>.<lang>.md. Files: video/<ref>.mp4 (720x1280, about 4 MB) and video/<ref>.webp (cover).
+# file_en = another file for the English page. instagram / facebook = the public post, when there is one.
+story-kimchi:
+  seconds: 29
+  subtitles: true
+snow-onion:
+  seconds: 23
+  instagram: https://www.instagram.com/reel/DhYj-pdzpvi/
+  facebook: https://www.facebook.com/reel/4701282050198341
+bulgogi-doshrock:
+  seconds: 11
+  file_en: bulgogi-doshrock-en
+jeyuk-tofu-kimchi:
+  seconds: 13
+box-choice:
+  seconds: 11
+  instagram: https://www.instagram.com/reel/DhdTwmGxkNO/
+  facebook: https://www.facebook.com/reel/1157263623532123

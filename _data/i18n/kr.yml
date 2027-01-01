@@ -42,3 +42,9 @@ key_view_all_posts: 모든 글 보기
 key_posted_on: "게시일 "
 key_back_to_blog: 블로그로 돌아가기
 key_back_to_home: 홈으로 돌아가기
+key_videos: "영상"
+para_videos_intro: "30초 안에 보는 도시락 음식과 이야기"
+key_view_all_videos: "모든 영상 보기"
+key_back_to_videos: "영상 목록으로"
+key_also_on: "다른 곳에서 보기"
+key_play_video: "영상 재생"

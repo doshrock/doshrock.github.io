@@ -35,6 +35,11 @@ instagram_username: "doshrock.mtl"
 email_address: "doshrock.com@gmail.com"
 markdown: kramdown
 
+# Short films: /videos/<ref>/ (fr), /videos-en/<ref>/, /videos-kr/<ref>/
+collections:
+  videos:
+    output: true
+
 # Google Analytics
 google_analytics: "G-7Z8LPXHRQF"
 

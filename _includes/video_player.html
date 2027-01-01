@@ -1,0 +1,12 @@
+{%- comment -%} One short film. usage: {% include video_player.html ref="story-kimchi" lazy=true %} {%- endcomment -%}
+{%- assign player_file = site.data.videos[include.ref] -%}
+{%- assign player_name = include.ref -%}
+{%- if page.lang == 'en' and player_file.file_en -%}{%- assign player_name = player_file.file_en -%}{%- endif -%}
+<video class="video-player" controls playsinline preload="none" width="720" height="1280" poster="/video/{{ include.ref }}.webp"{% if include.lazy %} loading="lazy"{% endif %}>
+  <source src="/video/{{ player_name }}.mp4" type="video/mp4">
+  {%- if player_file.subtitles %}
+  <track kind="captions" srclang="fr" label="Français" src="/video/{{ include.ref }}.fr.vtt">
+  <track kind="subtitles" srclang="en" label="English" src="/video/{{ include.ref }}.en.vtt"{% if page.lang == 'en' %} default{% endif %}>
+  <track kind="subtitles" srclang="ko" label="한국어" src="/video/{{ include.ref }}.ko.vtt"{% if page.lang == 'kr' %} default{% endif %}>
+  {%- endif %}
+</video>

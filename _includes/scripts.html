@@ -1,21 +1,22 @@
 <!-- Disqus -->
 <!--script id="dsq-count-scr" src="//doshrock.disqus.com/count.js" async></script-->
 <!-- jQuery -->
-<script src="js/jquery.js"></script>
+<script src="/js/jquery.js"></script>
 
 <!-- Bootstrap 5.3.3 JavaScript Bundle (includes Popper) -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 
 <!-- Plugin JavaScript -->
-<script src="js/jquery.easing.min.js"></script>
+<script src="/js/jquery.easing.min.js"></script>
 
 <!-- Custom Theme JavaScript -->
-<script src="js/creative.js"></script>
+<script src="/js/creative.js"></script>
 
 <!-- Menu Image Modal Script -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     var modal = document.getElementById('menuImageModal');
+    if (!modal) return; // only the home page has it
     var modalImg = document.getElementById('menuModalImage');
     var closeBtn = document.getElementsByClassName('menu-modal-close')[0];
     var imageLinks = document.getElementsByClassName('menu-image-link');

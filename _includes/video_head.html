@@ -1,0 +1,35 @@
+{%- assign film_file = site.data.videos[page.ref] -%}
+{%- assign file_name = page.ref -%}
+{%- if page.lang == 'en' and film_file.file_en -%}{%- assign file_name = film_file.file_en -%}{%- endif -%}
+{%- if page.ref -%}{%- assign path = page.ref | append: '/' -%}{%- assign about = page.excerpt | strip_html | strip -%}{%- else -%}{%- assign path = '' -%}{%- assign about = site.data.i18n[page.lang].para_videos_intro -%}{%- endif %}
+    <title>{{ page.title | escape }} | Doshrock</title>
+    <meta name="description" content="{{ about | escape }}">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <link rel="alternate" hreflang="fr" href="{{ site.url }}/videos/{{ path }}">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/videos-en/{{ path }}">
+    <link rel="alternate" hreflang="ko" href="{{ site.url }}/videos-kr/{{ path }}">
+    <meta property="og:site_name" content="Doshrock">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ about | escape }}">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    {%- if page.ref %}
+    <meta property="og:type" content="video.other">
+    <meta property="og:image" content="{{ site.url }}/video/{{ page.ref }}.webp">
+    <meta property="og:video" content="{{ site.url }}/video/{{ file_name }}.mp4">
+    <meta property="og:video:type" content="video/mp4">
+    <meta property="og:video:width" content="720">
+    <meta property="og:video:height" content="1280">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": {{ page.title | jsonify }},
+      "description": {{ about | jsonify }},
+      "thumbnailUrl": "{{ site.url }}/video/{{ page.ref }}.webp",
+      "contentUrl": "{{ site.url }}/video/{{ file_name }}.mp4",
+      "uploadDate": "{{ page.date | date: '%Y-%m-%d' }}T12:00:00-05:00",
+      "duration": "PT{{ film_file.seconds }}S",
+      "publisher": { "@type": "Restaurant", "name": "Doshrock", "url": "{{ site.url }}", "telephone": "+1-514-545-9115", "address": "15742 boul. de Pierrefonds, Pierrefonds, QC" }
+    }
+    </script>
+    {%- endif %}

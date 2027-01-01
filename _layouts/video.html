@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{% if page.lang == 'kr' %}ko{% else %}{{ page.lang }}{% endif %}">
+
+{% include head.html %}
+
+<body id="page-top">
+  {% include nav.html %}
+  {%- assign file = site.data.videos[page.ref] %}
+
+  <main class="video-page">
+    <div class="container">
+      <div class="video-watch">
+        {% include video_player.html ref=page.ref %}
+        <article>
+          <h1>{{ page.title }}</h1>
+          <p class="text-muted"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if page.lang == 'en' %}{{ page.date | date: '%Y-%m-%d' }}{% elsif page.lang == 'kr' %}{{ page.date | date: '%Y년 %-m월 %-d일' }}{% else %}{{ page.date | date: '%d/%m/%Y' }}{% endif %}</time></p>
+          {{ content }}
+          {%- if file.instagram or file.facebook %}
+          <p>{%- include i18n.html token='key_also_on' %}{% if file.instagram %} <a href="{{ file.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if file.instagram and file.facebook %} ·{% endif %}{% if file.facebook %} <a href="{{ file.facebook }}" target="_blank" rel="noopener">Facebook</a>{% endif %}</p>
+          {%- endif %}
+          <p class="video-actions">
+            <a href="https://doshrock.clusterpos.com/#/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">{%- include i18n.html token='order_online' -%}</a>
+            <a href="/videos{% if page.lang == 'en' %}-en{% elsif page.lang == 'kr' %}-kr{% endif %}/" class="btn btn-outline-primary">&larr; {% include i18n.html token='key_back_to_videos' %}</a>
+          </p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  {% include bootstrap_js.html %}
+</body>
+
+</html>

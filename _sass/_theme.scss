@@ -378,3 +378,27 @@ aside.bg-dark h2 { color: var(--ink); }
     :root:not([data-theme="light"]) iframe[src*="google.com/maps"] { @include dark-map; }
 }
 :root[data-theme="dark"] iframe[src*="google.com/maps"] { @include dark-map; }
+
+// Short films: cards (home, /videos*) and the page of one film
+
+.video-grid { list-style: none; margin: 40px 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
+.video-card { display: block; text-decoration: none; color: var(--ink); }
+.video-cover { position: relative; display: block; aspect-ratio: #{"9 / 16"}; border-radius: 12px; overflow: hidden; background: var(--surface-raised); }
+.video-cover img { width: 100%; height: 100%; object-fit: cover; }
+.video-cover .fa-play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 60px; height: 60px; padding-left: 5px; border-radius: 50%; background: rgba(16, 6, 6, .62); color: #fff; font-size: 22px; line-height: 60px; text-align: center; }
+.video-length { position: absolute; right: 10px; bottom: 10px; padding: 2px 8px; border-radius: 6px; background: rgba(16, 6, 6, .72); color: #fff; font-size: 13px; font-weight: 600; }
+.video-title { display: block; word-break: keep-all; margin-top: 12px; font-weight: 600; line-height: 1.35; }
+.video-card:hover .video-title, .video-card:focus-visible .video-title { color: var(--primary); }
+.video-card:hover .fa-play { background: var(--primary); color: var(--on-primary); }
+.video-page { padding: 120px 0 88px; }
+.video-watch { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 48px; align-items: center; max-width: 980px; margin: 0 auto; }
+.video-player { display: block; width: 100%; max-width: 400px; height: auto; aspect-ratio: #{"9 / 16"}; margin: 0 auto; border-radius: 12px; background: #100606; }
+.video-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+@media (max-width: 767px) {
+    .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+    .video-cover .fa-play { width: 48px; height: 48px; line-height: 48px; font-size: 18px; }
+    .video-title { font-size: 15px; }
+    .video-page { padding: 96px 0 56px; }
+    .video-watch { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}

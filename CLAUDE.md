@@ -107,6 +107,17 @@ file with a fresh POS export or the descriptions are lost.
 The printed menu pages are `img/menu/print/menu2027_1..6.jpg` (1280x1656, Letter, exported from
 the 2027-01 print menu build in the newdoshrock repo, `docs/menu-2027/`).
 
+### Adding a Short Film
+
+Every film posted on Instagram or the Facebook Page also goes on `/videos/`, newest first; the home page shows the last four.
+
+1. `video/<ref>.mp4` (720x1280, H.264, crf 26, maxrate 1800k, faststart; about 4 MB) and `video/<ref>.webp` (720 px cover)
+2. An entry in `_data/videos.yml` (length, public post links; `subtitles: true` needs `video/<ref>.{fr,en,ko}.vtt`)
+3. Three texts: `_videos/<ref>.fr.md`, `.en.md`, `.kr.md` (copy an existing one; `permalink` sets the language folder)
+4. A film that tells a story also gets a blog post in three languages with `{% include video_player.html ref="<ref>" lazy=true %}`
+
+GitHub Pages limits the published site to 1 GB (486 MB on 2026-12-31), so never commit the full-size master.
+
 ### Adding Translations
 
 1. Add key-value pairs to all three files: `_data/i18n/en.yml`, `fr.yml`, `kr.yml`

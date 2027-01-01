@@ -18,6 +18,9 @@
                     <a class="nav-link page-scroll" href="/#full-menu">{%- include i18n.html token='key_menu' -%}</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link page-scroll" href="/#videos">{%- include i18n.html token='key_videos' -%}</a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link page-scroll" href="/#news">{%- include i18n.html token='key_news' -%}</a>
                 </li>
                 <li class="nav-item">
@@ -41,6 +44,17 @@
                 </li>
                 <li class="nav-item">
                     <a class="nav-link page-scroll {%- if page.lang=="kr" %} btn btn-primary {% endif %}" href="/blog-kr">한국어</a>
+                </li>
+                {% elsif page.layout == 'video_list' or page.layout == 'video' %}
+                {% if page.ref %}{% assign video_path = page.ref | append: '/' %}{% else %}{% assign video_path = '' %}{% endif %}
+                <li class="nav-item">
+                    <a class="nav-link {%- if page.lang == 'fr' %} btn btn-primary {% endif %}" href="/videos/{{ video_path }}">Français</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {%- if page.lang == 'en' %} btn btn-primary {% endif %}" href="/videos-en/{{ video_path }}">English</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {%- if page.lang == 'kr' %} btn btn-primary {% endif %}" href="/videos-kr/{{ video_path }}">한국어</a>
                 </li>
                 {% else %}
                 <li class="nav-item">
